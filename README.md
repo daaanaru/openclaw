@@ -25,8 +25,6 @@ Mac mini M4で常時稼働させる想定。
 ### インストールと起動
 
 ```bash
-cd 10_プロジェクト/openclaw/
-
 # 1. 依存パッケージをインストール
 pip install -r requirements.txt
 
@@ -93,7 +91,7 @@ openclaw/
 ├── .env.example                           # 環境変数テンプレート
 ├── .env                                   # 実際の環境変数（git管理外）
 ├── .gitignore                             # .env等を除外
-├── CLAUDE.md                              # プロジェクト状況（AIが読む用）
+├── CLAUDE.md                              # プロジェクト状況
 ├── README.md                              # これ
 ├── docs/
 │   ├── setup-guide.md                     # セットアップ手順（詳細版）
