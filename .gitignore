@@ -1,0 +1,11 @@
+# 環境変数（APIキー等）
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 仮想環境
+venv/
+.venv/
